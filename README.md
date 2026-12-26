@@ -7,8 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/anuragjoshi325/DSA/tree/master/0066-plus-one) |
+| [0283-move-zeroes](https://github.com/anuragjoshi325/DSA/tree/master/0283-move-zeroes) |
 ## Math
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/anuragjoshi325/DSA/tree/master/0066-plus-one) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/anuragjoshi325/DSA/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
